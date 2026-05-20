@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Late Wife",
+    "slug": "expo-departure-planner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "latewife",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.phungnlg.latewife",
+      "associatedDomains": ["applinks:latewife.app", "applinks:latewife.app.link"],
+      "infoPlist": {
+        "NSUserNotificationsUsageDescription": "We notify you when it's time to leave."
+      }
+    },
+    "android": {
+      "package": "com.phungnlg.latewife",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            { "scheme": "https", "host": "latewife.app" },
+            { "scheme": "latewife", "host": "meetup" }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+      "permissions": ["POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-linking",
+      "expo-notifications"
+    ]
+  }
+}
